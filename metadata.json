@@ -1,0 +1,6 @@
+{
+  "name": "UrbanMind AI",
+  "description": "Smart AI-powered multi-agent 3D city traffic management simulation with cooperative DQN intersection agents, CNN ambulance detection, emergency route priority, live analytics, and public traffic map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
